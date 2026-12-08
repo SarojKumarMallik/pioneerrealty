@@ -12,20 +12,15 @@ import {
   ChevronRight,
   CloudRain,
   DoorOpen,
-  Download,
   Droplets,
-  ExternalLink,
   FileText,
   Flame,
-  GraduationCap,
-  HeartPulse,
   Images,
   Landmark,
   Mail,
   MapPin,
   Maximize2,
   MessageCircle,
-  Navigation,
   PawPrint,
   Phone,
   PlayCircle,
@@ -44,8 +39,7 @@ import {
 } from 'lucide-react'
 import './PropertyDetail.css'
 
-const PHONE_DISPLAY = '+91 98250 19550'
-const PHONE_RAW = '919825019550'
+const PHONE_RAW = '918828252777'
 const EMAIL = 'pjshah1955@gmail.com'
 
 /* Used when no `property` prop is passed. Add image and PDF paths where blank. */
@@ -127,8 +121,6 @@ const AMENITY_ICONS = {
   Parking: Car,
 }
 
-const NEARBY_ICONS = { Hospital: HeartPulse, School: GraduationCap, Market: ShoppingBag }
-
 /* Label for each optional field shown in the "Property Overview" table */
 const OVERVIEW_FIELDS = [
   ['superArea', 'Super Built-up Area'],
@@ -152,71 +144,6 @@ const OVERVIEW_FIELDS = [
 
 const hasValue = (v) => v !== undefined && v !== null && v !== ''
 
-/* Turns "₹2.45 Cr" or "₹85 Lakh" into a number. Returns null if unsure. */
-const parsePrice = (price) => {
-  const text = String(price || '').toLowerCase().replace(/,/g, '')
-  if (/month|\/mo|rent|onward|-|–/.test(text)) return null
-  const match = text.match(/\d+(\.\d+)?/)
-  if (!match) return null
-  const num = parseFloat(match[0])
-  if (/cr/.test(text)) return num * 10000000
-  if (/lakh|lac|\d\s*l\b/.test(text)) return num * 100000
-  return num >= 100000 ? num : null
-}
-
-const formatINR = (n) => `₹${Math.round(n).toLocaleString('en-IN')}`
-
-/* ---------- EMI calculator ---------- */
-const EmiCalculator = ({ amount }) => {
-  const [down, setDown] = useState(20)
-  const [rate, setRate] = useState(8.5)
-  const [years, setYears] = useState(20)
-
-  const loan = amount * (1 - down / 100)
-  const r = rate / 12 / 100
-  const n = years * 12
-  const emi = (loan * r * (1 + r) ** n) / ((1 + r) ** n - 1)
-
-  const sliders = [
-    { label: 'Down Payment', value: down, set: setDown, min: 10, max: 80, step: 5, unit: '%' },
-    { label: 'Interest Rate', value: rate, set: setRate, min: 6, max: 14, step: 0.1, unit: '%' },
-    { label: 'Loan Tenure', value: years, set: setYears, min: 5, max: 30, step: 1, unit: ' yrs' },
-  ]
-
-  return (
-    <div className="detail-emi">
-      <div className="detail-emi-controls">
-        {sliders.map((s) => (
-          <label key={s.label} className="detail-slider">
-            <span className="detail-slider-head">
-              <span>{s.label}</span>
-              <strong>
-                {Number(s.value.toFixed(1))}
-                {s.unit}
-              </strong>
-            </span>
-            <input
-              type="range"
-              min={s.min}
-              max={s.max}
-              step={s.step}
-              value={s.value}
-              onChange={(e) => s.set(Number(e.target.value))}
-            />
-          </label>
-        ))}
-      </div>
-      <div className="detail-emi-result">
-        <span className="spec-lbl">Estimated Monthly EMI</span>
-        <strong>{formatINR(emi)}</strong>
-        <span>Loan amount: {formatINR(loan)}</span>
-        <span>Total interest: {formatINR(emi * n - loan)}</span>
-        <small>Indicative only. Actual rates depend on your lender.</small>
-      </div>
-    </div>
-  )
-}
-
 /* ---------- Main view ---------- */
 const DetailView = ({
   property,
@@ -235,8 +162,6 @@ const DetailView = ({
   const documents = property.documents || []
   const overview = OVERVIEW_FIELDS.filter(([key]) => hasValue(property[key]))
   const mapQuery = encodeURIComponent(property.mapQuery || property.location || '')
-  const isRent = /rent|lease/i.test(property.type || '')
-  const priceValue = isRent ? null : property.priceValue || parsePrice(property.price)
   const area = property.superArea || property.sqft
 
   const similar = allProperties
@@ -292,25 +217,12 @@ const DetailView = ({
     `Hello, I am interested in "${property.title}" (${property.location}). Please share more details.`
   )}`
 
-  const brochureButton = property.brochureUrl ? (
-    <a href={property.brochureUrl} download className="detail-call-btn">
-      <Download size={16} aria-hidden="true" />
-      <span>Download Brochure</span>
-    </a>
-  ) : (
-    <button type="button" className="detail-call-btn" onClick={inquire}>
-      <Download size={16} aria-hidden="true" />
-      <span>Request Brochure</span>
-    </button>
-  )
-
   const sections = [
     ['detail-about', 'Overview', true],
     ['detail-plans', 'Floor Plans', floorPlans.length > 0],
     ['detail-rooms', 'Room Sizes', rooms.length > 0],
     ['detail-amenities', 'Amenities', amenities.length > 0],
     ['detail-location', 'Location', Boolean(mapQuery)],
-    ['detail-emi', 'EMI', Boolean(priceValue)],
   ].filter(([, , show]) => show)
 
   return (
@@ -441,7 +353,6 @@ const DetailView = ({
                 <CalendarCheck2 size={17} aria-hidden="true" />
                 <span>Book Site Visit</span>
               </button>
-              {brochureButton}
             </div>
           </div>
         </div>
@@ -488,7 +399,10 @@ const DetailView = ({
               </button>
               <a href={`tel:+${PHONE_RAW}`} className="detail-call-btn">
                 <Phone size={16} aria-hidden="true" />
-                <span>Call {PHONE_DISPLAY}</span>
+                <span className="detail-call-stack">
+                  <span>+91 88282 52777</span>
+                  <span>+91 79779 08454</span>
+                </span>
               </a>
               <a href={whatsappLink} target="_blank" rel="noreferrer" className="detail-whatsapp-btn">
                 <MessageCircle size={16} aria-hidden="true" />
@@ -640,25 +554,16 @@ const DetailView = ({
               {nearby.length > 0 && (
                 <ul className="detail-nearby">
                   {nearby.map((place) => {
-                    const Icon = NEARBY_ICONS[place.name] || Navigation
+                    const label = place.label || place.name
                     return (
-                      <li key={place.name}>
-                        <Icon size={20} aria-hidden="true" />
-                        <span>{place.name}</span>
-                        <strong>{place.distance}</strong>
+                      <li key={label}>
+                        <span>{label}</span>
+                        {place.distance && <strong>{place.distance}</strong>}
                       </li>
                     )
                   })}
                 </ul>
               )}
-              <a
-                className="detail-text-link"
-                href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <ExternalLink size={16} aria-hidden="true" /> Open in Google Maps
-              </a>
             </section>
           </div>
         )}
@@ -675,12 +580,6 @@ const DetailView = ({
                   </li>
                 ))}
               </ul>
-            </section>
-          )}
-          {priceValue && (
-            <section id="detail-emi" className="detail-card">
-              <h2>EMI Calculator</h2>
-              <EmiCalculator amount={priceValue} />
             </section>
           )}
         </div>

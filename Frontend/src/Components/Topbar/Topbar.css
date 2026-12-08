@@ -103,22 +103,7 @@
 }
 
 @media (max-width: 768px) {
-  .topbar-right {
-    display: none;
-  }
-
-  .topbar-inner {
-    justify-content: center;
-    padding-block: 0.5rem;
-  }
-
-  .topbar-left {
-    justify-content: center;
-  }
-}
-
-@media (max-width: 480px) {
-  .topbar-divider {
+  .topbar {
     display: none;
   }
 }

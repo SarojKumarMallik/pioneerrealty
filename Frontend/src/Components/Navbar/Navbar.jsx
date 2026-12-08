@@ -221,10 +221,13 @@ const Navbar = ({ activePage, onNavigate, onBookSiteVisit }) => {
 
         <div className="drawer-footer">
           <div className="drawer-contact-box">
-            <a href="tel:+919825019550" className="drawer-contact-row">
+            <div className="drawer-contact-row">
               <span className="drawer-contact-label">Mobile</span>
-              <span className="drawer-contact-val">+91 98250 19550</span>
-            </a>
+              <span className="drawer-contact-val">
+                <a href="tel:+918828252777">+91 88282 52777</a> /{' '}
+                <a href="tel:+917977908454">+91 79779 08454</a>
+              </span>
+            </div>
             <a href="mailto:pjshah1955@gmail.com" className="drawer-contact-row">
               <span className="drawer-contact-label">Email</span>
               <span className="drawer-contact-val">pjshah1955@gmail.com</span>
@@ -255,7 +258,14 @@ const Navbar = ({ activePage, onNavigate, onBookSiteVisit }) => {
           <button
             type="button"
             className="nav-primary-btn mobile-full-btn"
-            onClick={() => handleLinkClick('contact')}
+            onClick={() => {
+              setMenuOpen(false)
+              if (onBookSiteVisit) {
+                onBookSiteVisit()
+              } else {
+                handleLinkClick('contact')
+              }
+            }}
           >
             <svg viewBox="0 0 24 24" aria-hidden="true" className="nav-btn-icon">
               <path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v13A2.5 2.5 0 0 1 19.5 22h-15A2.5 2.5 0 0 1 2 19.5v-13A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 8h-15v9.5c0 .28.22.5.5.5h14a.5.5 0 0 0 .5-.5V10ZM12 12.2a2.5 2.5 0 0 1 2.5 2.5c0 1.75-2.5 4.3-2.5 4.3s-2.5-2.55-2.5-4.3a2.5 2.5 0 0 1 2.5-2.5Z" />

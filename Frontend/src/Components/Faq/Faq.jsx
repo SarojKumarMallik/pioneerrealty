@@ -37,7 +37,7 @@ const FAQ_ITEMS = [
     category: 'Site Visits',
     question: 'How do I book a site visit or get home loan assistance?',
     answer:
-      'Click "Book Site Visit" in the top bar or contact us at pjshah1955@gmail.com / +91 98250 19550. We assist you from site visit and flat selection through bank loan sanction and registry.',
+      'Click "Book Site Visit" in the top bar or contact us at pjshah1955@gmail.com / +91 88282 52777 / +91 79779 08454. We assist you from site visit and flat selection through bank loan sanction and registry.',
   },
 ]
 

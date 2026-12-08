@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
-import { ArrowRight, Award, Building2, CalendarCheck2, MapPin, ShieldCheck, Sparkles } from 'lucide-react'
-import heroEstateImg from '../../assets/hero-estate.jpg'
-import heroSkylineImg from '../../assets/hero-skyline.jpg'
+import { ArrowRight, CalendarCheck2, MapPin, ShieldCheck } from 'lucide-react'
+import heroEstateImg from '../../assets/hero-estate.png'
+import heroSkylineImg from '../../assets/hero-skyline.png'
 import './Herosection.css'
 
 const HERO_SLIDES = [
@@ -80,7 +80,7 @@ const Herosection = ({ onSearch, onNavigate, onBookSiteVisit }) => {
         <div className="hero-top-row">
           <div key={currentSlide.id} className="hero-content">
             <span className="hero-eyebrow">
-              <Sparkles size={13} aria-hidden="true" />
+              <ShieldCheck size={14} aria-hidden="true" />
               RERA-Approved CP Projects · Vangani &amp; Badlapur
             </span>
 
@@ -131,25 +131,6 @@ const Herosection = ({ onSearch, onNavigate, onBookSiteVisit }) => {
           </div>
 
           <div className="hero-right-stack">
-            <div className="hero-metrics-card" aria-label="Brokerage highlights">
-              <div className="metric-item">
-                <Award size={18} className="metric-icon" aria-hidden="true" />
-                <span className="metric-value">13+ Yrs</span>
-                <span className="metric-label">CP Experience</span>
-              </div>
-              <div className="metric-divider" aria-hidden="true" />
-              <div className="metric-item">
-                <Building2 size={18} className="metric-icon" aria-hidden="true" />
-                <span className="metric-value">9+ Projects</span>
-                <span className="metric-label">Vangani &amp; Badlapur</span>
-              </div>
-              <div className="metric-divider" aria-hidden="true" />
-              <div className="metric-item">
-                <ShieldCheck size={18} className="metric-icon" aria-hidden="true" />
-                <span className="metric-value">0%</span>
-                <span className="metric-label">Zero Brokerage</span>
-              </div>
-            </div>
 
             <div className="hero-slide-controls" aria-label="Hero slide controls">
               {HERO_SLIDES.map((slide, index) => (

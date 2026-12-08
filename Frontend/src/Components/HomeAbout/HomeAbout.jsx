@@ -1,7 +1,7 @@
 import React from 'react'
-import pioneerEmblem from '../../assets/pioneer-emblem.png'
-import mainEstateImg from '../../assets/breadcrumb-about.jpg'
-import detailVillaImg from '../../assets/breadcrumb-reviews.jpg'
+import mainEstateImg from '../../assets/tulsi-viraj/tulsi-viraj-2.jpg'
+import rajTulsiThumb from '../../assets/raj-tulsi-aangan/raj-tulsi-1.jpg'
+import dhruvThumb from '../../assets/dhruv-residency/dhruv-2.jpg'
 import './HomeAbout.css'
 
 const CAPABILITIES = [
@@ -46,34 +46,23 @@ const HomeAbout = ({ onNavigate, onBookSiteVisit }) => {
               alt="Pioneer Realty architectural skyline tower"
               className="bento-main-img"
             />
-            <div className="bento-main-scrim" aria-hidden="true" />
-            <div className="bento-glass-overlay">
-              <img
-                src={pioneerEmblem}
-                alt=""
-                aria-hidden="true"
-                className="bento-emblem"
-              />
-              <div>
-                <span className="bento-badge-title">Pioneer Realty · Channel Partner</span>
-                <span className="bento-badge-sub">Dream | Invest | Grow</span>
-              </div>
-            </div>
           </div>
 
           <div className="bento-bottom-row">
             <div className="bento-thumb-card">
               <img
-                src={detailVillaImg}
-                alt="Illuminated luxury residential pavilion"
+                src={rajTulsiThumb}
+                alt="Raj Tulsi Aangan residential project"
                 className="bento-thumb-img"
               />
             </div>
 
-            <div className="bento-metric-card">
-              <span className="bento-metric-num">13+</span>
-              <span className="bento-metric-label">Years of Real Estate &amp; CP Experience</span>
-              <span className="bento-metric-cities">Vangani West · Vangani East · Badlapur</span>
+            <div className="bento-thumb-card">
+              <img
+                src={dhruvThumb}
+                alt="Dhruv Residency residential project"
+                className="bento-thumb-img"
+              />
             </div>
           </div>
         </div>

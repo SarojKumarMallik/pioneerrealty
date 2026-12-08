@@ -12,7 +12,7 @@
 
 .navbar {
   width: 100%;
-  padding: 0.44rem var(--gutter);
+  padding: 0.65rem var(--gutter);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -444,6 +444,13 @@
   .mobile-drawer-overlay,
   .mobile-drawer {
     display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0.85rem var(--gutter);
+    min-height: 68px;
   }
 }
 

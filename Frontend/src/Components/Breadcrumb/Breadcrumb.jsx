@@ -160,17 +160,6 @@ const Breadcrumb = ({ activePage, selectedProperty, onNavigate }) => {
         </nav>
       </div>
 
-      <svg
-        className="page-banner-wave"
-        viewBox="0 0 1440 84"
-        preserveAspectRatio="none"
-        aria-hidden="true"
-      >
-        <path
-          d="M0,36 C280,86 640,-8 1020,44 C1220,72 1345,58 1440,34 L1440,84 L0,84 Z"
-          fill="var(--bg-page)"
-        />
-      </svg>
     </section>
   )
 }

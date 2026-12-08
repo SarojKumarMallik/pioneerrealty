@@ -8,7 +8,7 @@ const OFFICES = [
     city: 'Vangani West Advisory Desk',
     address: 'Near Vangani Railway Station, Vangani West, Thane, MH 421503',
     hours: 'Mon – Sun · 9:30 AM – 7:30 PM',
-    phone: '+91 98250 19550',
+    phone: '+91 88282 52777 / +91 79779 08454',
     email: 'pjshah1955@gmail.com',
     mapQuery: 'Vangani+West,+Thane,+Maharashtra+421503',
   },
@@ -18,7 +18,7 @@ const OFFICES = [
     city: 'Vangani East Project Desk',
     address: 'Raj Tulsi Aangan & Tulsi Viraj Corridor, Vangani East, MH 421503',
     hours: 'Mon – Sun · 9:30 AM – 7:30 PM',
-    phone: '+91 98250 19550',
+    phone: '+91 88282 52777 / +91 79779 08454',
     email: 'pjshah1955@gmail.com',
     mapQuery: 'Vangani+East,+Thane,+Maharashtra+421503',
   },
@@ -28,7 +28,7 @@ const OFFICES = [
     city: 'Badlapur West CP Desk',
     address: 'Station Road, Badlapur West, Thane, Maharashtra 421503',
     hours: 'Mon – Sun · 10:00 AM – 7:30 PM',
-    phone: '+91 98250 19550',
+    phone: '+91 88282 52777 / +91 79779 08454',
     email: 'pjshah1955@gmail.com',
     mapQuery: 'Badlapur+West,+Thane,+Maharashtra+421503',
   },
@@ -298,7 +298,7 @@ const Contact = ({ selectedProperty }) => {
                     required
                     value={formData.phone}
                     onChange={handleChange}
-                    placeholder="+91 98250 19550"
+                    placeholder="+91 88282 52777"
                   />
                 </div>
 

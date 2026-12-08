@@ -1,6 +1,6 @@
 import React from 'react'
 import pioneerEmblem from '../../assets/pioneer-emblem.png'
-import ctaShowcaseImg from '../../assets/breadcrumb-gallery.jpg'
+import ctaShowcaseImg from '../../assets/ashtavinayak-complex/ashtavinayak-1.jpg'
 import './CtaBanner.css'
 
 const HIGHLIGHTS = [
@@ -74,9 +74,11 @@ const CtaBanner = ({ activePage, onNavigate, onBookSiteVisit }) => {
             />
             <div className="cta-badge-text">
               <span className="cta-badge-label">Direct Advisory Line</span>
-              <a href="tel:+919825019550" className="cta-badge-phone">
-                +91 98250 19550
-              </a>
+              <span className="cta-badge-phone">
+                <a href="tel:+918828252777">+91 88282 52777</a>
+                <span className="cta-phone-sep" aria-hidden="true">/</span>
+                <a href="tel:+917977908454">+91 79779 08454</a>
+              </span>
             </div>
           </div>
         </div>

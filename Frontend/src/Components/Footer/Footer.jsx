@@ -142,12 +142,15 @@ const Footer = ({ onNavigate, onProjectSelect }) => {
             <h3 className="footer-heading">Get in Touch</h3>
 
             <div className="footer-contact-list">
-              <a href="tel:+919825019550" className="footer-contact-item">
+              <div className="footer-contact-item">
                 <svg viewBox="0 0 24 24" aria-hidden="true" className="footer-contact-icon">
                   <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z" />
                 </svg>
-                <span>+91 98250 19550</span>
-              </a>
+                <span>
+                  <a href="tel:+918828252777">+91 88282 52777</a> /{' '}
+                  <a href="tel:+917977908454">+91 79779 08454</a>
+                </span>
+              </div>
 
               <a href="mailto:pjshah1955@gmail.com" className="footer-contact-item">
                 <svg viewBox="0 0 24 24" aria-hidden="true" className="footer-contact-icon">
