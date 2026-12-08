@@ -1,0 +1,109 @@
+:root {
+  --bg-page: #faf8f3;
+  --bg-surface: #ffffff;
+  --bg-navy: #0a0a0c;
+  --bg-navy-deep: #050507;
+  --bg-charcoal: #141519;
+  --text-primary: #111216;
+  --text-secondary: #4d515b;
+  --text-muted: #767b87;
+  --accent-gold: #d4af37;
+  --accent-gold-light: #ecd078;
+  --accent-gold-dark: #a68020;
+  --accent-gold-soft: rgba(212, 175, 55, 0.14);
+  --border-light: #e5decb;
+  --border-dark: rgba(212, 175, 55, 0.22);
+  --shadow-sm: 0 4px 14px rgba(5, 5, 7, 0.08);
+  --shadow-md: 0 12px 32px rgba(5, 5, 7, 0.14);
+  --shadow-lg: 0 24px 48px rgba(0, 0, 0, 0.32);
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+
+  --container-max: 1320px;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.edge-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-gold-dark);
+}
+
+.section-eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 2px;
+  background-color: var(--accent-gold);
+}

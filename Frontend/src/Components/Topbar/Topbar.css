@@ -1,0 +1,124 @@
+.topbar {
+  width: 100%;
+  background-color: var(--bg-navy-deep);
+  color: #e5e7eb;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.topbar-inner {
+  width: 100%;
+  padding: 0.55rem var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.topbar-left,
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.topbar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: #d1d5db;
+  transition: color 0.2s ease;
+}
+
+.topbar-item:hover {
+  color: var(--accent-gold);
+}
+
+.topbar-icon {
+  width: 15px;
+  height: 15px;
+  fill: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.topbar-divider {
+  width: 1px;
+  height: 14px;
+  background-color: rgba(212, 175, 55, 0.25);
+}
+
+.topbar-socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.topbar-social-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.topbar-social-facebook {
+  background-color: #1877f2;
+}
+
+.topbar-social-instagram {
+  background: linear-gradient(135deg, #f58529 0%, #dd2a7b 55%, #8134af 100%);
+}
+
+.topbar-social-linkedin {
+  background-color: #0077b5;
+}
+
+.topbar-social-youtube {
+  background-color: #ff0000;
+}
+
+.topbar-social-btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-1px) scale(1.06);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.topbar-social-icon {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+@media (max-width: 900px) {
+  .topbar-hide-sm {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar-right {
+    display: none;
+  }
+
+  .topbar-inner {
+    justify-content: center;
+    padding-block: 0.5rem;
+  }
+
+  .topbar-left {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar-divider {
+    display: none;
+  }
+}

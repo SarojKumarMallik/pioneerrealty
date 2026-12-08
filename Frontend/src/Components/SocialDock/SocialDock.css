@@ -1,0 +1,107 @@
+.social-dock {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 95;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.social-dock-item {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  border-radius: 10px 0 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: -3px 3px 12px rgba(0, 0, 0, 0.2);
+  transition: width 0.22s ease, filter 0.2s ease, transform 0.22s ease;
+}
+
+.social-dock-item:hover {
+  width: 54px;
+  filter: brightness(1.08);
+}
+
+.social-dock-whatsapp {
+  background-color: #25d366;
+}
+
+.social-dock-linkedin {
+  background-color: #0077b5;
+}
+
+.social-dock-instagram {
+  background: linear-gradient(135deg, #f58529 0%, #dd2a7b 55%, #8134af 100%);
+}
+
+.social-dock-facebook {
+  background-color: #1877f2;
+}
+
+.social-dock-icon {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.social-dock-tooltip {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  background-color: #0a0a0c;
+  color: var(--accent-gold-light);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.34rem 0.72rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.social-dock-item:hover .social-dock-tooltip,
+.social-dock-item:focus-visible .social-dock-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+@media (max-width: 640px) {
+  .social-dock {
+    top: 50%;
+    bottom: auto;
+    right: 0;
+    transform: translateY(-50%);
+    gap: 0.32rem;
+  }
+
+  .social-dock-item {
+    width: 34px;
+    height: 36px;
+    border-radius: 8px 0 0 8px;
+    box-shadow: none;
+  }
+
+  .social-dock-item:hover {
+    width: 38px;
+  }
+
+  .social-dock-icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .social-dock-tooltip {
+    display: none;
+  }
+}

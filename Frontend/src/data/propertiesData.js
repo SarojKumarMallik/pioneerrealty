@@ -1,0 +1,260 @@
+import imgEstate from '../assets/hero-estate.jpg'
+import imgSkyline from '../assets/hero-skyline.jpg'
+import imgProperties from '../assets/breadcrumb-properties.jpg'
+import imgGallery from '../assets/breadcrumb-gallery.jpg'
+import imgAbout from '../assets/breadcrumb-about.jpg'
+import imgReviews from '../assets/breadcrumb-reviews.jpg'
+import imgContact from '../assets/breadcrumb-contact.jpg'
+import imgFounder from '../assets/founder-showcase.jpg'
+
+export const PROPERTIES = [
+  {
+    id: 'pr-101',
+    slug: 'dhruv-residency-vangani-west',
+    title: 'Dhruv Residency',
+    location: 'Vangani West, Thane',
+    category: 'Vangani West',
+    type: '1 RK · 1 BHK · 2 BHK',
+    price: '₹12.50 Lakhs onwards',
+    beds: '1 RK / 1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '360 – 840 sq ft',
+    badge: 'Vangani West',
+    image: imgProperties,
+    description:
+      'Dhruv Residency in Vangani West offers thoughtfully planned 1 RK (₹12.50L), 1 BHK (₹16.50L), and 2 BHK (₹23.50L) homes with modern layouts, RERA approval, and peaceful connectivity to Vangani Railway Station.',
+    amenities: [
+      '1 RK from ₹12.50 Lakhs',
+      '1 BHK from ₹16.50 Lakhs',
+      '2 BHK from ₹23.50 Lakhs',
+      'Near Vangani Railway Station',
+      '24/7 Water & Security',
+      'Zero Brokerage CP Deal',
+    ],
+  },
+  {
+    id: 'pr-102',
+    slug: 'deep-jyoti-vangani-west',
+    title: 'Deep Jyoti',
+    location: 'Vangani West, Thane',
+    category: 'Vangani West',
+    type: '1 RK · 1 BHK · 2 BHK',
+    price: '₹12.50 Lakhs onwards',
+    beds: '1 RK / 1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '355 – 825 sq ft',
+    badge: 'Vangani West',
+    image: imgEstate,
+    description:
+      'Deep Jyoti in Vangani West delivers value-driven 1 RK, 1 BHK, and 2 BHK residences engineered with quality RCC construction, sunlit rooms, and convenient access to schools and daily markets.',
+    amenities: [
+      '1 RK from ₹12.50 Lakhs',
+      '1 BHK from ₹16.50 Lakhs',
+      '2 BHK from ₹23.50 Lakhs',
+      'Clear Title & RERA Approved',
+      'Landscaped Open Space',
+      'Home Loan Assistance',
+    ],
+  },
+  {
+    id: 'pr-103',
+    slug: 'ashtvinayak-vangani-west',
+    title: 'Ashtvinayak',
+    location: 'Vangani West, Thane',
+    category: 'Vangani West',
+    type: '1 RK · 1 BHK · 2 BHK',
+    price: '₹12.50 Lakhs onwards',
+    beds: '1 RK / 1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '365 – 850 sq ft',
+    badge: 'Vangani West',
+    image: imgReviews,
+    description:
+      'Ashtvinayak is a serene gated residential enclave in Vangani West featuring spacious 1 RK, 1 BHK, and 2 BHK apartments tailored for first-time homeowners and long-term investors.',
+    amenities: [
+      '1 RK from ₹12.50 Lakhs',
+      '1 BHK from ₹16.50 Lakhs',
+      '2 BHK from ₹23.50 Lakhs',
+      'Vastu-Compliant Layouts',
+      'Lift & Power Backup',
+      'Direct Developer Pricing',
+    ],
+  },
+  {
+    id: 'pr-104',
+    slug: 'green-wood-vangani-west',
+    title: 'Green Wood',
+    location: 'Vangani West, Thane',
+    category: 'Vangani West',
+    type: '1 RK · 1 BHK · 2 BHK',
+    price: '₹12.50 Lakhs onwards',
+    beds: '1 RK / 1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '370 – 860 sq ft',
+    badge: 'Vangani West',
+    image: imgContact,
+    description:
+      'Surrounded by lush greenery in Vangani West, Green Wood combines calm suburban living with affordable 1 RK, 1 BHK, and 2 BHK residences built with branded fittings.',
+    amenities: [
+      '1 RK from ₹12.50 Lakhs',
+      '1 BHK from ₹16.50 Lakhs',
+      '2 BHK from ₹23.50 Lakhs',
+      'Children Play Area',
+      'Gated Community Living',
+      'Zero Hidden Charges',
+    ],
+  },
+  {
+    id: 'pr-105',
+    slug: 'raj-tulsi-aangan-vangani-east',
+    title: 'Raj Tulsi Aangan',
+    location: 'Vangani East, Thane',
+    category: 'Vangani East',
+    type: '1 RK · 1 BHK · 2 BHK',
+    price: '₹12.50 Lakhs onwards',
+    beds: '1 RK / 1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '360 – 840 sq ft',
+    badge: 'Vangani East',
+    image: imgSkyline,
+    description:
+      'Raj Tulsi Aangan in Vangani East is a well-planned residential community offering comfortable 1 RK, 1 BHK, and 2 BHK homes with quick station access and vibrant neighborhood amenities.',
+    amenities: [
+      'Well-Planned Township',
+      '24/7 Security & CCTV',
+      'Ample Parking Space',
+      'Close to Station & Market',
+      'Bank Loan Approved',
+      'Direct CP Assistance',
+    ],
+  },
+  {
+    id: 'pr-106',
+    slug: 'tulsi-viraj-vangani-east',
+    title: 'Tulsi Viraj',
+    location: 'Vangani East, Thane',
+    category: 'Vangani East',
+    type: '1 RK · 1 BHK · 2 BHK',
+    price: '₹12.50 Lakhs onwards',
+    beds: '1 RK / 1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '365 – 845 sq ft',
+    badge: 'Vangani East',
+    image: imgGallery,
+    description:
+      'Tulsi Viraj brings modern residential living to Vangani East with spacious balconies, quality construction, and easy access to schools, hospitals, and highways.',
+    amenities: [
+      'Modern Elevation',
+      'Branded Sanitary Fittings',
+      'Dedicated Water Supply',
+      'Easy Station Connectivity',
+      'RERA Registered',
+      'On-Time Possession',
+    ],
+  },
+  {
+    id: 'pr-107',
+    slug: 'shashwat-group-badlapur-west',
+    title: 'Shashwat Group',
+    location: 'Badlapur West, Thane',
+    category: 'Badlapur West',
+    type: '1 BHK · 2 BHK',
+    price: '₹26 Lakhs onwards',
+    beds: '1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '580 – 960 sq ft',
+    badge: 'Badlapur West',
+    image: imgAbout,
+    description:
+      'Shashwat Group projects in Badlapur West offer premium 1 BHK homes starting from ₹26 Lakhs and spacious 2 BHK residences starting from ₹35 Lakhs with urban lifestyle amenities.',
+    amenities: [
+      '1 BHK starting ₹26 Lakhs',
+      '2 BHK starting ₹35 Lakhs',
+      'Clubhouse & Fitness Zone',
+      'Prime Badlapur West Location',
+      'Earthquake-Resistant RCC',
+      'Zero Brokerage CP Deal',
+    ],
+  },
+  {
+    id: 'pr-108',
+    slug: 'ganesh-villa-badlapur-west',
+    title: 'Ganesh Villa',
+    location: 'Badlapur West, Thane',
+    category: 'Badlapur West',
+    type: '1 BHK · 2 BHK',
+    price: '₹26 Lakhs onwards',
+    beds: '1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '595 – 980 sq ft',
+    badge: 'Badlapur West',
+    image: imgFounder,
+    description:
+      'Ganesh Villa in Badlapur West combines tranquil family living with modern 1 BHK (from ₹26 Lakhs) and 2 BHK (from ₹35 Lakhs) apartments near key civic conveniences.',
+    amenities: [
+      '1 BHK starting ₹26 Lakhs',
+      '2 BHK starting ₹35 Lakhs',
+      'Gated Security',
+      'Senior Citizen Sit-Out',
+      'Clear Legal Title',
+      'Flexible Payment Plans',
+    ],
+  },
+  {
+    id: 'pr-109',
+    slug: 'visawa-group-badlapur-west',
+    title: 'Visawa Group',
+    location: 'Badlapur West, Thane',
+    category: 'Badlapur West',
+    type: '1 BHK · 2 BHK',
+    price: '₹26 Lakhs onwards',
+    beds: '1 & 2 BHK',
+    baths: '1 – 2 Baths',
+    sqft: '600 – 990 sq ft',
+    badge: 'Badlapur West',
+    image: imgProperties,
+    description:
+      'Visawa Group in Badlapur West delivers thoughtfully designed 1 BHK and 2 BHK homes starting at ₹26 Lakhs and ₹35 Lakhs respectively, ideal for families seeking comfort and value.',
+    amenities: [
+      '1 BHK starting ₹26 Lakhs',
+      '2 BHK starting ₹35 Lakhs',
+      'High-Speed Elevators',
+      'Rainwater Harvesting',
+      'Close to Badlapur Station',
+      'Transparent All-Inclusive Pricing',
+    ],
+  },
+]
+
+export const SERVICES = [
+  {
+    id: 'legally-verified',
+    title: 'Legally Verified',
+    description:
+      "100% litigation-free titles, legally approved gated communities, and full statutory clearances for your family's lifelong peace of mind.",
+  },
+  {
+    id: 'quality-built',
+    title: '100% Quality Built',
+    description:
+      'Engineered with earthquake-resistant RCC frameworks, premium branded fittings, and rigorous multi-stage quality inspections.',
+  },
+  {
+    id: 'zero-brokerage',
+    title: 'Zero Brokerage',
+    description:
+      'Buy directly from the developer with zero middleman commissions, direct builder pricing, and crystal-clear transaction terms.',
+  },
+  {
+    id: 'dedicated-support',
+    title: '24/7 Dedicated Support',
+    description:
+      'Dedicated relationship managers assist you through every milestone: from site visit to bank loan sanction and registry handover.',
+  },
+  {
+    id: 'transparent-pricing',
+    title: 'Transparent Pricing',
+    description:
+      'All-inclusive pricing with zero hidden surcharges or surprise costs. What you see is what you pay, guaranteed.',
+  },
+]
