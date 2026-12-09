@@ -573,3 +573,34 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Project Filter Pills ---------- */
+.reviews-project-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.reviews-project-pill {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(20, 20, 24, 0.12);
+  background: #ffffff;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reviews-project-pill:hover {
+  border-color: var(--accent-gold);
+  color: var(--text-primary);
+}
+
+.reviews-project-pill.is-active {
+  background: var(--bg-navy);
+  border-color: var(--bg-navy);
+  color: var(--accent-gold-light);
+  box-shadow: 0 6px 16px rgba(10, 12, 16, 0.14);
+}

@@ -1,11 +1,20 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { ArrowRight, Award, BadgeCheck, Building2, ChevronLeft, ChevronRight, MapPin, Search, ShieldCheck, Sparkles } from 'lucide-react'
 import { REVIEWS } from '../../data/reviewsData'
 import './Reviews.css'
 
 const SUMMARY_COPY =
-  'Trusted across 13+ years of real estate brokerage and Channel Partner (CP) guidance in Vangani West, Vangani East, and Badlapur West.'
+  'Hear directly from families and homebuyers across Vangani West, Vangani East, and Badlapur—guided with 13+ years of honest Channel Partner (CP) advice and zero brokerage.'
 const PAGE_SIZE = 6
+const PROJECT_FILTERS = [
+  'All Projects',
+  'Dhruv Residency',
+  'Deep Jyoti City',
+  'Ashtavinayak Complex',
+  'Tulsi Viraj',
+  'Raj Tulsi Aangan',
+  'Badlapur',
+]
 
 const toStars = (rating) => Math.min(5, Math.max(0, Math.round(Number(rating) || 0)))
 
@@ -88,10 +97,12 @@ const ReviewCard = ({ review }) => {
 
 const Reviews = ({ onNavigate, onWriteReview }) => {
   const [query, setQuery] = useState('')
+  const [projectFilter, setProjectFilter] = useState('All Projects')
   const [starFilter, setStarFilter] = useState(0)
   const [sort, setSort] = useState('default')
   const [visible, setVisible] = useState(PAGE_SIZE)
   const [slide, setSlide] = useState(0)
+  const [paused, setPaused] = useState(false)
 
   const total = REVIEWS.length
   const average = total
@@ -107,9 +118,18 @@ const Reviews = ({ onNavigate, onWriteReview }) => {
   const spotlight = featured[slide]
   const moveSlide = (dir) => setSlide((i) => (i + dir + featured.length) % featured.length)
 
+  useEffect(() => {
+    if (paused || featured.length <= 1) return undefined
+    const id = window.setInterval(() => {
+      setSlide((i) => (i + 1) % featured.length)
+    }, 6000)
+    return () => window.clearInterval(id)
+  }, [paused, featured.length])
+
   const term = query.trim().toLowerCase()
   const results = REVIEWS.filter(
     (r) =>
+      (projectFilter === 'All Projects' || r.projectTag === projectFilter) &&
       (!starFilter || toStars(r.rating) === starFilter) &&
       (!term ||
         [r.client, r.property, r.location, r.quote].join(' ').toLowerCase().includes(term))
@@ -124,6 +144,7 @@ const Reviews = ({ onNavigate, onWriteReview }) => {
 
   const reset = () => {
     setQuery('')
+    setProjectFilter('All Projects')
     applyStar(0)
   }
 
@@ -136,7 +157,7 @@ const Reviews = ({ onNavigate, onWriteReview }) => {
             Client Testimonials
           </span>
           <h1>
-            Trusted by <em>Homebuyers</em> Across Vangani &amp; Badlapur
+            Real Stories from <em>Families</em> Who Found Their Home
           </h1>
           <p>{SUMMARY_COPY}</p>
 
@@ -205,7 +226,11 @@ const Reviews = ({ onNavigate, onWriteReview }) => {
 
       <section className="reviews-main-band">
         {spotlight && (
-          <div className="reviews-spotlight">
+          <div
+            className="reviews-spotlight"
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
+          >
             <div className="reviews-spotlight-top">
               <span className="reviews-spotlight-badge">Featured Homebuyer Story</span>
               <Stars rating={spotlight.rating} />
@@ -231,6 +256,24 @@ const Reviews = ({ onNavigate, onWriteReview }) => {
             </div>
           </div>
         )}
+
+        <div className="reviews-project-pills" role="tablist" aria-label="Filter reviews by project">
+          {PROJECT_FILTERS.map((proj) => (
+            <button
+              key={proj}
+              type="button"
+              role="tab"
+              aria-selected={projectFilter === proj}
+              className={`reviews-project-pill ${projectFilter === proj ? 'is-active' : ''}`}
+              onClick={() => {
+                setProjectFilter(proj)
+                setVisible(PAGE_SIZE)
+              }}
+            >
+              {proj}
+            </button>
+          ))}
+        </div>
 
         <div className="reviews-toolbar">
           <label className="reviews-search">

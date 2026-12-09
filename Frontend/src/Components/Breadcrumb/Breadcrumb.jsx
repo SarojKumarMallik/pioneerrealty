@@ -1,9 +1,9 @@
 import React from 'react'
-import aboutBannerImg from '../../assets/breadcrumb-about.jpg'
-import propertiesBannerImg from '../../assets/breadcrumb-properties.jpg'
-import galleryBannerImg from '../../assets/breadcrumb-gallery.jpg'
-import reviewsBannerImg from '../../assets/breadcrumb-reviews.jpg'
-import contactBannerImg from '../../assets/breadcrumb-contact.jpg'
+import aboutBannerImg from '../../assets/breadcrumb-about.png'
+import propertiesBannerImg from '../../assets/breadcrumb-properties.png'
+import galleryBannerImg from '../../assets/breadcrumb-gallery.png'
+import reviewsBannerImg from '../../assets/breadcrumb-reviews.png'
+import contactBannerImg from '../../assets/breadcrumb-contact.png'
 import './Breadcrumb.css'
 
 const PAGE_CONFIG = {

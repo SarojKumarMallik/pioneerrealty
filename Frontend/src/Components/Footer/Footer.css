@@ -222,3 +222,7 @@ a.footer-contact-item:hover {
     text-align: center;
   }
 }
+
+.social-pill-whatsapp {
+  background-color: #25d366;
+}
