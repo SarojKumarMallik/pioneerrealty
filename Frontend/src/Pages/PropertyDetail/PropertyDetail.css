@@ -1021,3 +1021,42 @@
   line-height: 1.25;
   font-size: 0.8rem;
 }
+
+@media (max-width: 640px) {
+  .detail-top-nav {
+    flex-wrap: nowrap;
+    gap: 0.45rem;
+  }
+
+  .detail-back-btn,
+  .detail-verified-tag {
+    padding: 0.42rem 0.72rem;
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  .detail-top-actions {
+    min-width: 0;
+  }
+
+  .detail-verified-tag {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .detail-specs-bar,
+  .detail-summary .detail-specs-bar {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .detail-spec-box {
+    padding: 0.82rem 0.95rem;
+  }
+
+  .spec-val {
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+}

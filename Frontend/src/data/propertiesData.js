@@ -1,5 +1,11 @@
-import imgEstate from '../assets/hero-estate.jpg'
 import imgProperties from '../assets/breadcrumb-properties.jpg'
+import deepJyoti1 from '../assets/deep-jyoti/deep-jyoti-1.jpg'
+import deepJyoti2 from '../assets/deep-jyoti/deep-jyoti-2.jpg'
+import deepJyoti3 from '../assets/deep-jyoti/deep-jyoti-3.jpg'
+import deepJyoti4 from '../assets/deep-jyoti/deep-jyoti-4.jpg'
+import deepJyoti5 from '../assets/deep-jyoti/deep-jyoti-5.jpg'
+import deepJyoti6 from '../assets/deep-jyoti/deep-jyoti-6.jpg'
+import deepJyoti7 from '../assets/deep-jyoti/deep-jyoti-7.jpg'
 import imgAbout from '../assets/breadcrumb-about.jpg'
 import imgContact from '../assets/breadcrumb-contact.jpg'
 import imgFounder from '../assets/founder-showcase.jpg'
@@ -57,26 +63,70 @@ export const PROPERTIES = [
   },
   {
     id: 'pr-102',
-    slug: 'deep-jyoti-vangani-west',
-    title: 'Deep Jyoti',
-    location: 'Vangani West, Thane',
+    slug: 'deep-jyoti-city-vangani',
+    title: 'Deep Jyoti City',
+    location: 'Pashane, Vangani, Thane, Maharashtra',
     category: 'Vangani West',
-    type: '1 RK · 1 BHK · 2 BHK',
-    price: '₹12.50 Lakhs onwards',
-    beds: '1 RK / 1 & 2 BHK',
+    type: 'Residential Township · 1 BHK & 2 BHK',
+    price: '₹6.89 Lac – ₹14.04 Lac',
+    status: 'Ready to Move · Possession March 2025',
+    beds: '1 & 2 BHK',
     baths: '1 – 2 Baths',
-    sqft: '355 – 825 sq ft',
+    sqft: '210 – 420 sq. ft. (Carpet)',
     badge: 'Vangani West',
-    image: imgEstate,
+    image: deepJyoti1,
+    gallery: [
+      deepJyoti1,
+      deepJyoti2,
+      deepJyoti3,
+      deepJyoti4,
+      deepJyoti5,
+      deepJyoti6,
+      deepJyoti7,
+    ],
     description:
-      'Deep Jyoti in Vangani West delivers value-driven 1 RK, 1 BHK, and 2 BHK residences engineered with quality RCC construction, sunlit rooms, and convenient access to schools and daily markets.',
+      'Deep Jyoti City by Deep Jyoti Infra (Est. 2010) is a 3.38-acre residential township in Pashane, Vangani, Thane comprising 11 residential towers and 500 units. Ready to Move (Possession: March 2025) with 1 BHK and 2 BHK homes, over 26 lifestyle amenities, Collector-approved NA status, clear title, and nationalized bank home-loan assistance.',
+    highlights: [
+      'Developer: Deep Jyoti Infra (Est. 2010)',
+      'Project Area: 3.38 Acres · 11 Towers · 500 Units',
+      'Status: Ready to Move · Possession March 2025',
+      'Price Range: ₹6.89 Lac – ₹14.04 Lac (1 & 2 BHK)',
+      'Carpet Area: 210 – 420 sq. ft.',
+      'Collector-Approved NA Status · Clear Title · 7/12 Extract',
+      'Home-Loan Assistance via Nationalized Banks',
+    ],
     amenities: [
-      '1 RK from ₹12.50 Lakhs',
-      '1 BHK from ₹16.50 Lakhs',
-      '2 BHK from ₹23.50 Lakhs',
-      'Clear Title & RERA Approved',
-      'Landscaped Open Space',
-      'Home Loan Assistance',
+      'Swimming Pool',
+      'Clubhouse',
+      'Gymnasium',
+      'Jogging Track',
+      'Landscape Gardens & Fountains',
+      "Children's Play Area & Sand Pit",
+      'Nani-Nani Park',
+      'Yoga & Meditation Room',
+      'Acupressure Track & Indoor Games',
+      'Temple & Community Hall',
+      '24x7 CCTV & Security Cabin',
+      'Branded Elevators & Power Backup',
+      'Ample Stilt Parking & Cemented Roads',
+      '24x7 Water Supply & Wi-Fi Zone',
+      'Shops for Daily Needs',
+      'Shuttle Bus to Railway Station',
+    ],
+    documents: [
+      'Collector-Approved NA Status',
+      'Clear Title Certificate',
+      'Approved Town Planning',
+      '7/12 Land Extract Available',
+      'Nationalized Bank Loan Approved',
+    ],
+    nearby: [
+      { label: 'Vangani Railway Station (~1.2 km)', type: 'Transit' },
+      { label: 'Vangani Bus Depot (~1 km)', type: 'Transit' },
+      { label: 'Nearby Hospital (~600 m)', type: 'Hospital' },
+      { label: 'Vangani Market & Banks (~1 km)', type: 'Market' },
+      { label: 'Mumbai–Pune Highway (~1.5 km)', type: 'Highway' },
+      { label: 'Bhojghat Waterfall (~3.5 km) · Matheran (~7 km)', type: 'Market' },
     ],
   },
   {

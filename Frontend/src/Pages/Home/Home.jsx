@@ -25,8 +25,12 @@ const SERVICE_ICONS = {
   'transparent-pricing': ReceiptText,
 }
 
+const FEATURED_IDS = ['pr-101', 'pr-105', 'pr-103']
+
 const Home = ({ onNavigate, onSelectProperty, onBookSiteVisit }) => {
-  const featuredProperties = PROPERTIES.slice(0, 3)
+  const featuredProperties = FEATURED_IDS.map((id) =>
+    PROPERTIES.find((p) => p.id === id)
+  ).filter(Boolean)
 
   const handleHeroSearch = () => {
     const target = document.getElementById('featured-properties')
@@ -96,13 +100,13 @@ const Home = ({ onNavigate, onSelectProperty, onBookSiteVisit }) => {
                   {property.beds !== null && (
                     <span className="spec-item">
                       <BedDouble size={15} aria-hidden="true" />
-                      <span>{property.beds} Beds</span>
+                      <span>{property.beds}</span>
                     </span>
                   )}
                   {property.baths !== null && (
                     <span className="spec-item">
                       <Bath size={15} aria-hidden="true" />
-                      <span>{property.baths} Baths</span>
+                      <span>{property.baths}</span>
                     </span>
                   )}
                   <span className="spec-item">

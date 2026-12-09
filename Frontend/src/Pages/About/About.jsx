@@ -34,7 +34,7 @@ const CORE_VALUES = [
   {
     id: 'community',
     title: 'Community',
-    text: 'Contributing to the development of Bhubaneswar and Odisha’s real estate landscape.',
+    text: 'Contributing to the growth of Vangani and Badlapur’s residential real estate.',
     Icon: Users,
   },
 ]
@@ -55,7 +55,7 @@ const About = ({ onNavigate }) => {
           <span className="section-eyebrow">Core Standards</span>
           <h2 className="about-heading">Our Core Values</h2>
           <p className="about-values-lead">
-            Guiding Principles That Define Us: Committed to Integrity, Innovation, Excellence, and Community-Centric Growth in Bhubaneswar’s Real Estate Sector.
+            Guiding Principles That Define Us: Committed to Integrity, Innovation, Excellence, and Community-Centric Growth in Vangani &amp; Badlapur’s Real Estate Sector.
           </p>
         </div>
 

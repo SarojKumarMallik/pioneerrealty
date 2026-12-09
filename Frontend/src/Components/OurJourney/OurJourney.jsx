@@ -7,59 +7,59 @@ import {
   Home,
   MapPin,
 } from 'lucide-react'
-import img2007 from '../../assets/breadcrumb-contact.jpg'
-import img2015 from '../../assets/breadcrumb-about.jpg'
-import imgExpansion from '../../assets/breadcrumb-properties.jpg'
-import imgToday from '../../assets/breadcrumb-gallery.jpg'
+import imgBrokerage from '../../assets/dhruv-residency/dhruv-7.jpg'
+import imgVanganiWest from '../../assets/deep-jyoti/deep-jyoti-1.jpg'
+import imgExpansion from '../../assets/tulsi-viraj/tulsi-viraj-1.jpg'
+import imgToday from '../../assets/raj-tulsi-aangan/raj-tulsi-1.jpg'
 import './OurJourney.css'
 
 const JOURNEY_CHAPTERS = [
   {
-    id: 'chapter-2007',
+    id: 'chapter-2013',
     chapter: 'Chapter 01',
-    year: '2007',
-    shortLabel: 'The Beginning',
-    title: '2007 — The Beginning',
-    text: 'Our journey began in 2007, when our Founder & Managing Director, Mr. Subrat Kumar Raj, started his journey in land development. With a clear vision, strong understanding of the real estate sector, and a commitment to creating lasting value, he laid the foundation for what would become a growing real estate legacy.',
-    highlights: ['Founder: Mr. Subrat Kumar Raj', 'Land Development Foundation'],
-    image: img2007,
-    caption: 'Laying the groundwork for lasting land & real estate value',
+    year: '13+ Yrs',
+    shortLabel: 'Brokerage Foundation',
+    title: '13+ Years of Real Estate Brokerage',
+    text: 'Pioneer Realty began over 13 years ago with a clear commitment to honest real estate brokerage. By guiding first-time homebuyers and families through clear-title residential deals, we built lasting trust across the Thane–Karjat suburban corridor.',
+    highlights: ['13+ Years Brokerage Experience', 'Transparent Buyer Guidance'],
+    image: imgBrokerage,
+    caption: 'Dhruv Residency, Vangani West — 450+ flats sold by our team',
     Icon: Compass,
   },
   {
-    id: 'chapter-2015',
+    id: 'chapter-vangani-west',
     chapter: 'Chapter 02',
-    year: '2015',
-    shortLabel: 'SST Developers Pvt. Ltd.',
-    title: '2015 — SST Developers Pvt. Ltd.',
-    text: 'In 2015, this vision took a significant step forward with the establishment of SST Developers Pvt. Ltd. The company began its journey with a focus on developing quality real estate and creating opportunities for customers and investors.',
-    highlights: ['Incorporated 2015', 'Customer & Investor Opportunities'],
-    image: img2015,
-    caption: 'Formalizing quality-driven residential & commercial development',
+    year: 'CP',
+    shortLabel: 'Vangani West Projects',
+    title: 'Channel Partner (CP) — Vangani West',
+    text: 'Transitioning into a dedicated Channel Partner (CP), we partnered directly with leading developers in Vangani West including Dhruv Residency, Deep Jyoti City, Ashtavinayak Complex, and Green Wood—offering 1 RK (₹12.50L+), 1 BHK (₹16.50L+), and 2 BHK (₹23.50L+) homes.',
+    highlights: ['Dhruv Residency · Deep Jyoti City', 'Ashtavinayak Complex · Green Wood'],
+    image: imgVanganiWest,
+    caption: 'Deep Jyoti City — 11-tower township in Pashane, Vangani',
     Icon: Building2,
   },
   {
     id: 'chapter-expansion',
     chapter: 'Chapter 03',
     year: 'Growth',
-    shortLabel: 'Gated Communities & Homes',
-    title: 'Expanding Horizons — Gated Communities & Homes',
-    text: 'Over the years, the company expanded its presence by developing modern residential projects, duplex communities, and plotting layouts. With each successful project, SST Developers strengthened its reputation as a trusted developer in Bhubaneswar.',
-    highlights: ['Duplex Communities & Plotting', 'Trusted in Bhubaneswar'],
+    shortLabel: 'Vangani East & Badlapur',
+    title: 'Expanding Across Vangani East & Badlapur',
+    text: 'We expanded our CP network into Vangani East (Tulsi Viraj) and Badlapur (Raj Tulsi Aangan, Shashwat Group, Ganesh Villa, Visawa Group), connecting buyers with RERA-approved 1 BHK (starting ₹26L) and 2 BHK (starting ₹35L) residences.',
+    highlights: ['Tulsi Viraj · Raj Tulsi Aangan', 'Shashwat · Ganesh Villa · Visawa Group'],
     image: imgExpansion,
-    caption: 'Iconic gated communities and thoughtfully planned duplex homes',
+    caption: 'Tulsi Viraj — G+7 residential & commercial tower in Vangani East',
     Icon: Home,
   },
   {
     id: 'chapter-today',
     chapter: 'Chapter 04',
     year: 'Today',
-    shortLabel: 'Odisha & National Footprint',
-    title: 'Today — Expanding Horizons Across Odisha & India',
-    text: 'Today, SST Developers continues to strengthen its presence across Odisha—with iconic gated communities, luxury duplexes, and townships across Bhubaneswar, Puri, and Ganjam—while expanding its footprint into prime national corridors across India, including Navi Mumbai.',
-    highlights: ['Bhubaneswar · Puri · Ganjam', 'Expanding to Navi Mumbai'],
+    shortLabel: 'Zero-Brokerage Advisory',
+    title: 'Today — Your Trusted CP in Vangani & Badlapur',
+    text: 'Today, Pioneer Realty delivers end-to-end Channel Partner support—from site visits and flat selection to nationalized bank loan sanction and registration—with zero brokerage and direct developer pricing.',
+    highlights: ['Vangani West · Vangani East · Badlapur', 'Direct Developer Pricing · 0% Brokerage'],
     image: imgToday,
-    caption: 'Luxury townships across Odisha and prime corridors in India',
+    caption: 'Raj Tulsi Aangan — 8-wing completed residential community',
     Icon: MapPin,
   },
 ]

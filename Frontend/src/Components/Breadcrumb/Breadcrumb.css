@@ -144,11 +144,29 @@
 
 @media (max-width: 600px) {
   .page-banner {
-    min-height: 220px;
-    padding-bottom: 3.5rem;
+    min-height: 190px;
+    padding: 2rem var(--gutter);
   }
 
   .banner-breadcrumb-pill {
-    padding: 0.45rem 1rem;
+    padding: 0.42rem 0.9rem;
+    max-width: 100%;
+  }
+
+  .banner-breadcrumb-list {
+    flex-wrap: nowrap;
+    gap: 0.28rem;
+    overflow: hidden;
+  }
+
+  .banner-breadcrumb-link,
+  .banner-breadcrumb-current {
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  .banner-breadcrumb-current {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
